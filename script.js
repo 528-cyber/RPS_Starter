@@ -15,4 +15,18 @@
 //Function that plays the round
     function playRound(playerChoice) {
         console.log("Player has picked: " + playerChoice)
+
+        //Get Computers Choice
+        let randomNumber = Math.floor(Math.random() * 3)
+        let computerChoice
+
+        if (randomNumber === 0) {
+            computerChoice = "rock"
+        } else if (randomNumber === 1) {
+            computerChoice = "paper"
+        } else {
+            computerChoice = "scissors"
+        }
+        console.log("Computer had picked " + computerChoice)
+        
     }
