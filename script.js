@@ -1,8 +1,18 @@
-let playerName = prompt("What's your name?")
+//Get Username to use in site
+    let playerName = prompt("What's your name?")
 
-if (playerName === "" || playerName === null) {
-    playerName = "Player"
-}
+    if (playerName === "" || playerName === null) {
+        playerName = "Player"
+    }
 
-document.getElementById("greeting").textContent = "Welcome, " + playerName + "!"
-document.getElementById("playerLabel").textContent = playerName
+    document.getElementById("greeting").textContent = "Welcome, " + playerName + "!"
+    document.getElementById("playerLabel").textContent = playerName
+
+//Set Scoring Variables
+    let playerWins = 0
+    let computerWins = 0
+
+//Function that plays the round
+    function playRound(playerChoice) {
+        console.log("Player has picked: " + playerChoice)
+    }
