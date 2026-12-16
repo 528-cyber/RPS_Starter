@@ -10,44 +10,49 @@ body {
 
 .train {
   position: absolute;
-  left:-4000px;
+  left: clamp(-2400px,-80vw, -1500px);
+  height: 250px;
+  top: 20%;
 }
+
 
 
 .scrolling-background {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  z-index: -1;
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
 }
 
 .background-track {
-  display: flex;
-  width: 400%;
-  height: 100%;
-  animation: scrollBackground 30s linear infinite;
+    display: flex;
+    width: max-content;
+    height: 100%;
+    animation: scrollBackground 30s linear infinite;
 }
 
 .background-image {
-  flex: 0 0 25%;
-  height: 100%;
-  background-image: url("images/BgMountains.png");
-  background-size: 100% 100%;
-  background-position: center;
-  background-repeat: no-repeat;
+    flex: 0 0 100vw;
+    width: 100vw;
+    height: 100%;
+    background-image: url("images/BgMountains.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .background-image.mirrored {
-  transform: scaleX(-1);
+    transform: scaleX(-1);
 }
 
 @keyframes scrollBackground {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-200vw);
+    }
 }
+
 
 
