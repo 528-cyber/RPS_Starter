@@ -9,10 +9,12 @@ body {
 }
 
 .train {
-  position: absolute;
-  left: clamp(-2400px,-80vw, -1500px);
-  height: 250px;
-  top: 20%;
+    position: fixed;
+    right: 20%;
+    top: 49%;
+    height: 360px;
+    width: auto;
+    max-width: none;
 }
 
 
