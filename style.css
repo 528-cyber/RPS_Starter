@@ -11,8 +11,8 @@ body {
 .train {
     position: fixed;
     right: 20%;
-    top: 49%;
-    height: 360px;
+    top: 47%;
+    height: 42vh;
     width: auto;
     max-width: none;
 }
