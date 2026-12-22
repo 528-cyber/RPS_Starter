@@ -1,5 +1,6 @@
 :root {
   --dark-blue: #050620;
+  --dark-yellow:#bf9c3b;
 }
 
 
@@ -8,16 +9,51 @@ body {
   overflow: hidden;
 }
 
+.title-text {
+    color: var(--dark-yellow);
+    font-size: clamp(60px, 4vw, 70px);
+    padding-top: 50px;
+}
+
+.chart {
+    max-height: 200px;
+    min-height: 150px;
+    height:15vw;
+}
+
+.moon {
+    position:absolute;
+    z-index: -999;
+    left:90%;
+    top:5%;
+}
+
+@keyframes moon {
+    from {
+        transform: rotate(0deg);
+    } 
+    to {
+        transform: rotate(180deg);
+    }
+}
+
+/* finish keyframes */
+
 .train {
     position: fixed;
     right: 20%;
-    top: 47%;
-    height: 42vh;
+    top: 49%;
+    height: 40vh;
     width: auto;
     max-width: none;
 }
 
-
+.pixelify-sans {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
 
 .scrolling-background {
     position: fixed;
